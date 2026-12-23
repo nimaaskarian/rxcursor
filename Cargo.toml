@@ -1,0 +1,16 @@
+[package]
+name = "rxcursor"
+version = "0.1.0"
+edition = "2021"
+description = "Fast SVG-to-XCursor theme generator for Bibata-style cursor configs"
+license = "MIT"
+
+[dependencies]
+rayon = "1"
+resvg = { version = "0.51", default-features = false }
+toml = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
